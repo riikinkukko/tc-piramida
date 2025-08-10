@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Изменить 4 блок</title>
+    <link rel="shortcut icon" href="/media/logo/LOGOТИП.png"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <style>
+        .card {
+            display: flex;
+            margin: 1%;
+         }
+         .spis {
+            display: flex;
+            margin: 2%;
+            flex-wrap: wrap;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #007bff; /* Синий цвет */
+        }
+
+        input[type="text"],
+        input[type="file"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button[type="submit"] {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #0069d9;
+        }
+
+        .error {
+            color: red;
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="error">
+            {{ error }}
+        </div>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <h2>Добавить новый отдел</h2>
+            <label>Название
+                <input type="text" name="name">
+            </label>
+            <label>Время работы по будням
+                <input type="text" name="timetable_weekday">
+            </label>
+            <label>Время работы суббота
+                <input type="text" name="timetable_saturday" placeholder="">
+            </label>
+            <label>Время работы воскресенье
+                <input type="text" name="timetable_sunday" placeholder="">
+            </label>
+            <label>Логотип компании
+                <input type="file" name="image_block4">
+            </label>
+            <label>Контакт
+                <input type="text" name="contact">
+            </label>
+            <label>Ссылка на сайт (например, https://www.mvideo.ru/)
+                <input type="text" name="link" placeholder="">
+            </label>
+            <button type="submit" name="add">Добавить</button>
+        </form>
+    </div>
+
+    <form method="post" enctype="multipart/form-data">
+        <div class="cards-shop" id="cards-sh">
+        <div class="h_1">
+            <h1 style="margin-left: 3% ;">Отделы</h1>
+        </div>
+        <hr>
+            <div class="spis">
+        {% csrf_token %}
+        {% for market in markets %}
+            <div class="card" style="width: 18rem; border-radius: 30px; text-align:center">
+                <a href="{{ market.link_to_site }}">
+                    <img src="{{ market.image.url }}" class="card-img-top" alt="logo"
+                        style="border-top-left-radius: 30px; border-top-right-radius: 30px;">
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title">{{ market.name }}</h4>
+                    <p class="tel-number-h">Контакты:</p>
+                    <p class="tel-number">{{ market.telephone_number }}</p>
+                    <div class="dropdown">
+                        <button class="btn btn-light" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+                            style="border-radius: 20px; width: 16rem;">
+                            <p class=" card-text"> График работы</p>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item">
+                                    <h6>Будни</h6>
+                                            <p>{{ market.timetable_weekday }}</p>
+                                </a></li>
+                            <li><a class="dropdown-item">
+                                    <h6>Суббота<h6>
+                                            <p>{{ market.timetable_saturday }}</p>
+                                </a></li>
+                            <li><a class="dropdown-item">
+                                    <h6>Воскресенье<h6>
+                                            <p>{{ market.timetable_sunday }}</p></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <button type="submit" name="delete{{ market.id }}" style="max-height: 70
+                px;">Удалить</button>
+            </div>
+
+
+        {% endfor %}
+        </div>
+        </div>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Панель управления сайтом</title>
+    <link rel="shortcut icon" href="/media/logo/LOGOТИП.png"/>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0; /* Светло-серый фон */
+            color: #333; /* Темно-серый текст */
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #007bff; /* Синий цвет */
+        }
+
+        a {
+            text-decoration: none;
+            color: #007bff; /* Синий цвет */
+            padding: 10px 15px;
+            border-radius: 5px;
+            background-color: #fff; /* Белый фон */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Тень */
+            margin-bottom: 10px;
+            display: block; /* Занимает всю ширину */
+            transition: background-color 0.3s ease; /* Плавный переход */
+        }
+
+        a:hover {
+            background-color:  #87CEFA; /* Темнее синий */
+        }
+
+        .message-block {
+            background-color: #fff; /* Белый фон */
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Тень */
+        }
+    </style>
+</head>
+<body>
+  <h1>Ссылки</h1>
+  <a href="https://tc-piramida.ru/block1_edit">Изменить баннер</a>
+  <a href="https://tc-piramida.ru/block2_edit">Изменить новости и достижения</a>
+  <a href="https://tc-piramida.ru/add_photoset">Добавить альбом</a>
+  <a href="https://tc-piramida.ru/block4_edit">Изменить отделы</a> 
+  <a href="https://tc-piramida.ru/block5_edit">Изменить контакты</a>
+  <a href="https://tc-piramida.ru/">На главную</a>
+  <h1>Сообщения</h1>
+ <div class="message-block">
+    {% for message in messages %}
+        <form method="post">
+            {% csrf_token %}
+            <p><strong>Имя:</strong> {{ message.message_name }}</p>
+            <p><strong>Email:</strong> {{ message.message_email }}</p>
+            <p><strong>Тема:</strong> {{ message.message_subject }}</p>
+            <p><strong>Текст:</strong> {{ message.message_text }}</p>
+            <button type="submit" name="del{{message.id}}">Удалить данное сообщение</button>
+        </form>
+          
+      <hr>
+    {% empty %}
+      <h2>Новых сообщений нет</h2>
+    {% endfor %}
+  </div>
+</body>
+</html>

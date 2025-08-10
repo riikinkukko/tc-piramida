@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ТЦ Пирамида в Кирово-Чепецке</title>
+    <link rel="shortcut icon" href="/media/logo/LOGO.png"/>
+    <link rel="icon" href="/media/logo/LOGO.png" type="image/x-icon">
+    <meta name="description" content="ТЦ Пирамида в городе Кирово-Чепецк, краткая информация о торговом центре, часы работы, отделы, фотогаллерея, расположение и обратная связь">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <style>
+        :root {
+  --main-bg-color: rgb(41, 160, 202);
+  --second-bg-color: white;
+}
+body {
+  background-color: var(--main-bg-color);
+}
+.navbar {
+  background-color: var(--main-bg-color);
+  opacity: 80%;
+}
+.cont {
+  padding: 0%;
+}
+.div_zag {
+  border: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.h_2 {
+  margin-bottom: 15px;
+}
+.cards-shop {
+  display: block;
+  background-color: var(--second-bg-color);
+  padding: 5%;
+}
+.card_m {
+  display: flex;
+}
+.card-img-top{
+    display: flex; 
+    background-color:white;
+    object-fit: contain;
+    height:254.4px;
+    width: 254.4px;
+    align-items: center; 
+    justify-content: center;
+}
+.baton {
+  border: 2%;
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 16px;
+  color: black;
+}
+.logo_sh {
+  width: 300;
+  height: 300;
+}
+.img_logo {
+  width: 300;
+  height: 300;
+}
+.spis {
+  display: flex;
+  margin: 2%;
+  flex-wrap: wrap;
+}
+.card {
+  display: flex;
+  margin: 1%;
+  width: 16rem; 
+  border-radius: 30px; 
+  text-align:center
+}
+.banner {
+  margin-bottom: 0%;
+}
+.ban {
+  width: 100%;
+  height: 100%;
+}
+h3 {
+  margin-left: auto;
+  margin-right: auto;
+}
+.d-block {
+  border-radius: 30px;
+}
+.d-map {
+  margin: 2%;
+}
+.carousel-item {
+  background-color: white;
+  padding: 3%;
+}
+.news {
+  background-color: white;
+  padding: 5%;
+}
+.ph {
+  margin-left: 1%;
+  margin-right: 1%;
+  align-items: center;
+  border-radius: 30px;
+}
+.img_ph {
+  border-radius: 30px;
+  width: 15rem;
+}
+
+.cc {
+  padding: 4%;
+  margin: 2%;
+  background-color: var(--main-bg-color);
+  font-size: large;
+  border-radius: 30px;
+  
+  .shapeshift {
+  animation: rotate 1500ms cubic-bezier(0.77, 0, 0.175, 1) infinite;
+}
+
+.row1 {
+  display: flex;
+  margin: auto;
+  text-align: center;
+  width: 100%;
+  
+  &.animated {
+    justify-content: space-around;
+  }
+  
+  &.original {
+    border: 1px solid #29a0ca;
+    justify-content: center;
+    max-width: 500px;
+    
+    svg {
+      border: 1px solid #29A0CA;
+    }
+  }
+  
+  svg {
+    margin: 20px;
+    
+  }
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.spinner{
+  margin: auto;
+  display: block;
+  position: fixed;
+  top:45%;
+  left:45%;
+}
+.pro-nas {
+  background-color: var(--main-bg-color);
+}
+.accordion-button {
+  background-color: var(--main-bg-color);
+  color: white;
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar sticky-top navbar-expand-lg navbar-light bg-opacity-60">
+        <img src="/media/logo/LOGO.png" width="60px" height="50px" style="margin-left: 10%;">
+        <a class="navbar-brand" href="#" style="color:white;">ТЦ "Пирамида"</a>
+        <button class="navbar-toggler" style="margin-right: 10%" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav" style="margin-left: 10%;">
+                <li class="nav-item">
+                    <a class="nav-link" style="color:white;" href="#about">О нас</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" style="color:white;" href="#ach">Новости</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" style="color:white;" href="#cards-sh">Отделы</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" style="color:white;" href="#f-map">Адрес</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" style="color:white;" href="#contacts">Контакты</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+<div class="banner" style="position: relative; width: 100%;">
+    <div class="ban">
+        <img src="{{ block_1_image.url }}" class="w-100" alt="..." style="display: block; width: 100%; height: auto;">
+    </div>
+    <div class="text-overlay" style="position: absolute; bottom: 40%; left: 0; width: 100%; display: flex; justify-content: center;">
+        <div style="background-color: rgba(41, 160, 202, 0.6); padding: 10px 20px; width:100%; border-radius: 5px;">
+            <h1 class="display-4" style="color:white;background-color: transparent; text-align: center; margin: 0;">{{ block_1_text }}</h1>
+        </div>
+    </div>
+</div>
+
+
+    <!-- <div class="banner" style="position: relative;">
+        <div class="banner" style="position: relative;">
+    <div class="ban">
+        <img src="{{ block_1_image.url }}" class="w-100" alt="...">
+    </div>
+    <!--<div class="text-overlay" style="position: absolute; top: 0; left: 0; width: 100%; align-items: center; justify-content: center; background-color: rgba(41, 160, 202, 0.6); padding: 20px; box-sizing: border-box;">
+        <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-4 col-md-12" style="background-color: transparent; text-align: center;">{{ block_1_text }}</h1>
+        </div>
+    </div>
+</div>
+    <div class="ban">
+        <img src="{{ block_1_image.url }}" class="w-100" alt="...">
+    </div>
+    <div class="text-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 15%; margin-top: 23%; display: flex; align-items: center; justify-content: center; background-color: rgba(41, 160, 202, 0.6);">
+        <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-4 col-md-12" style="background-color: transparent; width: 100%; text-align: center;">{{ block_1_text }}</h1>
+        </div>
+    </div>
+</div>-->
+
+<div class="pro-nas" style="background-color:rgb(41, 160, 202); color:white;" id="about">
+<div class="accordion accordion-flush" id="accordionFlushExample" style="background-color:">
+    <div class="accordion-item" style="background-color:rgb(41, 160, 202); color:white;">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne" style="background-color:rgb(41, 160, 202); color:white;">
+                История
+            </button>
+        </h2>
+        <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body" style="background-color:rgb(41, 160, 202); color:white;">ТЦ Пирамида открыл свои двери для жителей города 12.05.12, а спустя 2 года, 07.07,14, к успевшему
+                полюбится
+                горожанам торговому центру, была пристроена вторая очередь здания, которая прекрасно вписалась как в
+                дизайн существующего строения, так и в облик района. ТЦ Пирамида имеет 2 этажа и общую площадь около
+                3000 м2. В нем представлены федеральные сети (Сбербанк, Цирюльник, Эльдорадо, Галамарт и др.).
+                А так же крупные региональные (Красота Профи, Эдем, Хлеббери, Сон и я, Орто+Доктор...). Кроме того,
+                многие из них представлены в нашем городе в единственном "экземпляре", ещё и поэтому интерес к данному
+                торговому центру жителей Кирово-Чепецка и района растёт год от года.</div>
+        </div>
+    </div>
+    <div class="accordion-item" style="background-color:rgb(41, 160, 202); color:white;">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo" style="background-color:rgb(41, 160, 202); color:white;">
+                Описание
+            </button>
+        </h2>
+        <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body" style="background-color:rgb(41, 160, 202); color:white;">Здание находится в самом оживлённом и коммерчески привлекательном районе города, имеет выгодное
+                расположение, удобную инфраструктуру, современную детскую площадку с одной стороны и вместительную
+                автопарковку с другой, что подчёркивает уникальность этого объекта. В городе нет другого торгового
+                центра имеющего возможность похвастаться такой автостоянкой и сквером для семейного отдыха одновременно.
+                Есть возможность подъезда и разгрузки для еврофур, при этом нет проблем с безопасностью и беспокойством
+                для жителей соседних домов, что является на сегодня головной болью для большинства магазинов.</div>
+        </div>
+    </div>
+    <div class="accordion-item" style="background-color:rgb(41, 160, 202); color:white;">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree" style="background-color:rgb(41, 160, 202); color:white;">
+                Достижения
+            </button>
+        </h2>
+        <div id="flush-collapseThree" class="accordion-collapse collapse"
+            data-bs-parent="#accordionFlushExample">
+            <div class="accordion-body" style="background-color:rgb(41, 160, 202); color:white;" >В 2015 году, а затем и в 2018, по результатам конкурса «Торговая марка
+                года», ТЦ Пирамида занял первое место среди торговых центров и предприятий розничной торговли, а
+                так же регулярно становится победителем по результатам социологического опроса населения «Самая
+                популярная торговая точка» (в рамках смотра-конкурса «Торговая марка года»). Все достижения вы
+                можете посмотреть в следующем блоке.</div>
+        </div>
+    </div>
+</div>
+</div>
+    <div class="achievements" style="display: flex;">
+        <div class="cont col-md-6" style="background-color: white; ">
+            <div id="carouselExampleIndicators" class="carousel slide" style="position: relative; z-index: 1; background-color: white; ">
+                <div class="achivka" id="ach">
+                    <div id="carouselExample" class="carousel slide">
+                        <div class="carousel-inner">
+                            {% for image in block_2_images %}
+                                {% if forloop.counter == 1 %}
+                                    <div class="carousel-item active">
+                                        <img src="{{ image.image.url }}" class="d-block w-100" style="width: 630px; height: 420px;"  alt="...">
+                                    </div>
+                                {% else %}
+                                    <div class="carousel-item">
+                                        <img src="{{ image.image.url }}" class="d-block w-100" style="width: 630px; height: 420px;" alt="...">
+                                    </div>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="news col-md-6">
+            <h2 style="color: #007bff;">{{ block_2_title }}</h2>
+            <hr><h4>Мы работаем каждый день!</h4><p></p>
+            <h6>По будням: с 10:00 до 20:00</h6><p></p>
+            <h6>Суббота: с 10:00 до 18:00</h6><p></p>
+            <h6>Воскресенье: с 10:00 по 17:00</h6><hr>
+            <p id="news">{{block_2_text}}</p>
+            
+            
+        </div>
+    </div>
+    <div class="album">
+            {% for obj in lst %}
+
+                    {% if forloop.counter0 in nmbr %}
+                        <a href="https://tc-piramida.ru/edit_photoset/{{obj.id}}" style="text-decoration: none; color: white"><h1 class="text-center display-5">{{ obj.name }}</h1></a>
+                    {% else %}
+                    <div class="of_album" style="display: flex; align-items: center; justify-content: center; row-gap: 15%;">
+                        {% for photo in obj %}
+                                {% if forloop.counter0 < 5 %}
+                                    <div class="card ph">
+                                        <img src="{{ photo.image.url }}" class="d-block w-100 h-70">
+                                    </div>
+                                {% endif %}
+                        {% endfor %}
+
+                    </div>
+                    <hr>
+                    {% endif %}
+            {% endfor %}
+    </div>
+    <div class="cards-shop" id="cards-sh">
+        <div class="h_1">
+            <h1 style="margin-left: 3% ;">Отделы</h1>
+        </div>
+        <hr>
+        <div class="spis">
+        {% for market in markets %}
+            <div class="card" style="width: 16rem; border-radius: 30px; text-align:center">
+                <a href="{{ market.link_to_site }}">
+                    <img src="{{ market.image.url }}" class="card-img-top" alt="logo"
+                        style="border-top-left-radius: 30px; border-top-right-radius: 30px; width: 255.4px; height: 255.4px; object-fit: cover">
+                </a>
+                <div class="card-body">
+                    <h4 class="card-title">{{ market.name }}</h4>
+                    <p class="tel-number-h">Контакты:</p>
+                    <p class="tel-number">{{ market.telephone_number }}</p>
+                    <div class="dropdown">
+                        <button class="btn btn-light dropvniz" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+                            style="border-radius: 20px; width: 14rem;">
+                            <p class=" card-text"> График работы</p>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item">
+                                    <h6>Будни</h6>
+                                            <p>{{ market.timetable_weekday }}</p>
+                                </a></li>
+                            <li><a class="dropdown-item">
+                                    <h6>Суббота</h6>
+                                            <p>{{ market.timetable_saturday }}</p>
+                                </a></li>
+                            <li><a class="dropdown-item">
+                                    <h6>Воскресенье</h6>
+                                            <p>{{ market.timetable_sunday }}</p></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        {% endfor %}
+        </div>
+        </div>
+    <div class="map" style="margin: 3%;">
+        <div class="d-map">
+            <div class="text-map">
+                <h1 class="display-3" style="margin-left: 3%; color: white;">Наш адрес</h1>
+            </div>
+            <hr>
+            <div class="contr" style="margin: 2%; border-radius: 40px; background-color: white; padding: 1%;">
+                <iframe id="f-map"
+                    src="https://yandex.ru/map-widget/v1/?um=constructor%3A79d67d95b9cb215864d4bd44ad487a316f2ce92e5074743a20b8ffd0f7af38d0&amp;source=constructor"
+                    width="100%" height="550" frameborder="0" style="border-radius: 20px;"></iframe>
+            </div>
+        </div>
+    </div>
+    <div class="contact" id="contacts" style="background-color: white; padding: 3%;">
+        <h1 style="margin: 2%;">Свяжитесь с нами любым удобным способом</h1>
+        <hr>
+        
+        <div class="obshiy-cont" style="display: flex; justify-content: center;">
+            
+            <div class="form-chat col-md-4">
+                <form method="post">
+                {% csrf_token %}
+                <div class="input-group mb-3">
+                    <input type="text" name="message_name" class="form-control" aria-label="Sizing example input"
+                        aria-describedby="inputGroup-sizing-default" placeholder="Ваше имя">
+                </div>
+                <div class="input-group mb-3">
+                    <input type="email" class="form-control" name="message_email" aria-label="Sizing example input"
+                        aria-describedby="inputGroup-sizing-default" placeholder="Электронная почта">
+                </div>
+                <div class="input-group mb-3">
+                    <input type="text" class="form-control" aria-label="Sizing example input" name="message_subject"
+                        aria-describedby="inputGroup-sizing-default" placeholder="Тема вашего сообщения">
+                </div>
+                <div class="input-group mb-3">
+                    <textarea class="form-control" name="message_text" id="exampleFormControlTextarea1" rows="3"
+                        placeholder="Текст вашего сообщения"></textarea>
+                </div>
+                <button class="btn" type="submit"
+                    style="background-color: rgb(41, 160, 202); color:white">Отправить</button>
+                </form>
+            </div>
+            
+            <div class="text-cont col-md-4" style="margin-left: 7%;">
+                <div class="cont-cc" style="display: flex; flex-direction: column; justify-content: start;">
+                    <div class="cc" style="display: flex; flex-direction: row;">
+                        <div class="ph-cc" style="margin-right: 2%;">
+                            <img src="media/logo/telephone.png" alt="icon" width="80px" height="80px">
+                        </div>
+                        <div class="inf-cc" style="margin-left: 0%; color: white;">
+                            <div class="name-cc" style="">
+                                По вопросам аренды
+                            </div>
+                            <div class="text-cc" style="margin-top: 7%; white-space: nowrap;">
+                                <p>+7(912)828-88-52</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cc" style="display: flex; flex-direction: row;">
+                        <div class="ph-cc" style="margin-right: 2%;">
+                            <img src="media/logo/email.png" alt="icon" width="80px" height="80px">
+                        </div>
+                        <div class="inf-cc" style="margin-left: 0%; color: white;">
+                            <div class="name-cc" style="">
+                                По вопросам аренды
+                            </div>
+                            <div class="text-cc" style="margin-top: 7%; white-space: nowrap;">
+                                <p>tc-piramida@mail.ru</p>
+                            </div>
+                        </div>
+                    </div>
+                    {% for contact in contacts %}
+                        <div class="cc" style="display: flex; flex-direction: row;">
+                        <div class="ph-cc" style="margin-right: 2%;">
+                            <img src="media/logo/telephone.png" alt="icon" width="80px" height="80px">
+                        </div>
+                        <div class="inf-cc" style="margin-left: 0%; color: white;">
+                            <div class="name-cc" style=" white-space: nowrap;">
+                                {{ contact.text }}
+                            </div>
+                            <div class="text-cc" style="margin-top: 7%; white-space: nowrap;">
+                                <p>{{ contact.telephone }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+  <footer class="text-center bg-body-tertiary">
+        <div class="container pt-4">
+            <section class="mb-4">
+                <a data-mdb-ripple-init class="btn btn-link btn-floating btn-lg text-body m-1"
+                    href="https://vk.com/las.chepegas" role="button" data-mdb-ripple-color="dark"><img
+                        src="https://sun9-77.userapi.com/impg/Filk0l35N8dY65OBt8Zn-Ux5bIZ5JgSggq4TBQ/PhFzIhHq6tA.jpg?size=512x512&quality=95&sign=2b5c2f125e4b08109fcc519c99f9fe1d&type=album"
+                        style="width: 30px; height: 30px;"></a>
+                <a data-mdb-ripple-init class="btn btn-link btn-floating btn-lg text-body m-1"
+                    href="https://t.me/system_43" role="button" data-mdb-ripple-color="dark"><img
+                        src="https://sun9-59.userapi.com/impg/3hDoa3G-A1LWNJTEb-FwqHyWf3X7lEu3ND9mfA/UxlN8tA9hz4.jpg?size=512x512&quality=95&sign=db22e2513c0ab4e71fe1164e97ddc10f&type=album"
+                        style="width: 30px; height: 30px;"></a>
+            </section>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2024 TemaSeva & Co
+        </div>
+    </footer>
+</body>
+</html>

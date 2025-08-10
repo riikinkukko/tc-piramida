@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Изменить 5 блок</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #007bff; /* Синий цвет */
+        }
+
+        input[type="text"],
+        input[type="tel"] {
+            width: 300px;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button[type="submit"] {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #0069d9;
+        }
+
+        .contact-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form method="post">
+            {% csrf_token %}
+            <label>Название организации <input type="text" name="text"></label>
+            <label>Контакт организации <input type="tel" name="telephone"></label>
+            <button type="submit" name="add">Добавить</button>
+        </form>
+
+        <form method="post">
+            {% csrf_token %}
+            {% for contact in contacts %}
+                <div class="contact-item">
+                    <span>{{ contact.text }} - {{ contact.telephone }}</span>
+                    <button type="submit" name="delete{{ contact.id }}">Удалить</button>
+                </div>
+            {% endfor %}
+        </form>
+    </div>
+</body>
+</html>
